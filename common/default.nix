@@ -83,11 +83,6 @@
     mpv.enable = true;
     darcs.enable = true;
 
-    nh = {
-      enable = true;
-      clean.enable = true;
-    };
-
     nixcord = {
       enable = true;
       discord = {
@@ -472,6 +467,7 @@
       enable = true;
       enableNushellIntegration = true;
       enableBashIntegration = true;
+      extraPackages = with pkgs; [inshellisense];
     };
 
     starship = {
