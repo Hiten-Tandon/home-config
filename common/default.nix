@@ -85,13 +85,10 @@
 
     nixcord = {
       enable = true;
-      discord = {
-        enable = true;
-        vencord.enable = true;
-      };
+    
       vesktop = {
         enable = true;
-        package = stable.vesktop;
+        package = pkgs.vesktop;
       };
       dorion = {
         enable = false;
