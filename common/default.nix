@@ -26,7 +26,7 @@
       pandoc
       extera-next
       proton-authenticator
-      proton-vpn
+      stable.proton-vpn
       proton-pass
       easyeffects
       fetch
@@ -85,7 +85,11 @@
 
     nixcord = {
       enable = true;
-    
+      discord.phoenix = {
+        enable = true;
+        patch.enable = true;
+      };
+
       vesktop = {
         enable = true;
         package = pkgs.vesktop;
@@ -111,28 +115,32 @@
         notifyAboutUpdates = false;
         useQuickCss = true;
         plugins = {
-          betterFolders = {
-            enable = false;
-            closeAllFolders = true;
-            closeAllHomeButton = true;
-            closeOthers = true;
-            forceOpen = true;
-            keepIcons = true;
+          sunbird = {
+            call-timer.enable = true;
+            ctrl-enter-send.enable = true;
           };
-          betterGifPicker.enable = true;
-          betterRoleContext.enable = true;
-          betterSessions.enable = true;
-          betterSettings.enable = true;
-          betterUploadButton.enable = true;
-          biggerStreamPreview.enable = true;
-          callTimer.enable = true;
-          consoleJanitor.enable = true;
-          copyFileContents.enable = true;
-          fakeNitro.enable = true;
-          fixImagesQuality.enable = true;
-          forceOwnerCrown.enable = true;
-          webKeybinds.enable = true;
-          volumeBooster.enable = true;
+          # betterFolders = {
+          #   enable = false;
+          #   closeAllFolders = true;
+          #   closeAllHomeButton = true;
+          #   closeOthers = true;
+          #   forceOpen = true;
+          #   keepIcons = true;
+          # };
+          # betterGifPicker.enable = true;
+          # betterRoleContext.enable = true;
+          # betterSessions.enable = true;
+          # betterSettings.enable = true;
+          # betterUploadButton.enable = true;
+          # biggerStreamPreview.enable = true;
+          # callTimer.enable = true;
+          # consoleJanitor.enable = true;
+          # copyFileContents.enable = true;
+          # fakeNitro.enable = true;
+          # fixImagesQuality.enable = true;
+          # forceOwnerCrown.enable = true;
+          # webKeybinds.enable = true;
+          # volumeBooster.enable = true;
         };
       };
     };
@@ -464,7 +472,7 @@
       enable = true;
       enableNushellIntegration = true;
       enableBashIntegration = true;
-      extraPackages = with pkgs; [inshellisense];
+      extraPackages = with pkgs; [ inshellisense ];
     };
 
     starship = {
